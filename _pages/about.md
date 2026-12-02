@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "👨‍🎓About Me"
+title: "👨🎓About Me"
 author_profile: true
 redirect_from:
   - /about/
@@ -352,6 +352,55 @@ redirect_from:
 
 
   /* =========================================================
+     Visitors
+     ========================================================= */
+
+  .visitor-section {
+    margin-top: 2.8rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid var(--page-soft-border);
+    text-align: center;
+  }
+
+  .visitor-map-box {
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto;
+    padding: 0.6rem 0.7rem;
+    border: 1px solid var(--page-border);
+    border-radius: 8px;
+    background-color: var(--page-background);
+    box-shadow: 0 2px 8px rgba(31, 41, 55, 0.035);
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+
+  .visitor-map-box:hover {
+    border-color: #c9ced5;
+    box-shadow: 0 6px 16px rgba(31, 41, 55, 0.07);
+  }
+
+  .visitor-map-widget {
+    width: 100%;
+    line-height: 0;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+
+  .visitor-map-widget a {
+    display: block;
+    border-bottom: none !important;
+  }
+
+  .visitor-map-widget img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+
+  /* =========================================================
      Responsive design
      ========================================================= */
 
@@ -469,6 +518,20 @@ redirect_from:
       color: #222222 !important;
       background-color: #dddddd;
       border-color: #dddddd;
+    }
+
+    .visitor-map-box {
+      background-color: var(--page-background);
+      box-shadow: none;
+    }
+
+    .visitor-map-box:hover {
+      border-color: #626871;
+      box-shadow: none;
+    }
+
+    .visitor-map-widget {
+      filter: invert(0.85) hue-rotate(180deg);
     }
   }
 </style>
@@ -951,6 +1014,19 @@ redirect_from:
            href="https://link.springer.com/journal/10994"
            target="_blank"
            rel="noopener noreferrer">Machine Learning (MLJ)</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =======================================================
+       Visitors
+       ======================================================= -->
+
+  <section class="visitor-section" aria-label="Visitor map">
+    <div class="visitor-map-box">
+      <div class="visitor-map-widget">
+        <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=TbXhvRAZVtF0gGk7AAx3fz6RLgsoHOrI1QVbE21DdsU&cl=d5dbe3&co=ffffff&cmo=41678b&cmn=c59628&ct=6b7280&w=a"></script>
       </div>
     </div>
   </section>
