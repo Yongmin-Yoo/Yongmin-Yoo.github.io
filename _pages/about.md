@@ -717,7 +717,7 @@ redirect_from:
       </div>
 
       <a class="paper-button"
-         href="https://arxiv.org/abs/2608.16269"
+         href="https://aclanthology.org/2026.aacl-long.241/"
          target="_blank"
          rel="noopener noreferrer">
         View paper
@@ -746,7 +746,7 @@ redirect_from:
 
       <div class="news-paper-title">
         <em>
-          Adaptive Cost-Efficient Evaluation for Reliable Patent Claim Validation
+          Adaptive Cost-Efficient Evaluation for Reliable Patent Claim Generation
         </em>
       </div>
 
